@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flai cafe, Bangsar</title>
+<meta name="description" content="flai is a cafe in Bangsar, Kuala Lumpur, serving local and western food, coffee and matcha.">
+<!-- Keeps this demo out of Google. Delete the next line if flai adopts the site. -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-photo" src="images/breakfast-pancake.jpg" alt="Breakfast Pancake: pancakes with butter, sunny side up eggs and beef bacon" width="1206" height="1345">
+  <div class="hero-text">
+    <h1><img src="images/logo-white.png" alt="flai" width="1000" height="456"></h1>
+    <p>A Bangsar cafe for nasi lemak, pancakes, coffee and matcha.</p>
+    <div class="buttons">
+      <a class="button solid" href="#menu">See the menu</a>
+      <a class="button" href="#visit">Find us</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="menu" class="menu">
+    <h2>Menu</h2>
+    <nav class="tabs" aria-label="Menu sections">
+      <a href="#beans">Beans</a><a href="#drinks">Drinks</a><a href="#local">Local</a><a href="#western">Western</a><a href="#desserts">Desserts</a>
+    </nav>
+
+    <section class="group" id="beans">
+      <h3>Coffee beans</h3>
+      <div class="cats">
+      <section class="cat bean">
+        <h4>Houseblend</h4>
+        <p class="origin">Uganda x Papua New Guinea</p>
+        <p class="notes">Medium dark roast. Caramel, chocolaty, full bodied, yet balanced.</p>
+        <dl><div><dt>Black</dt><dd>RM 10</dd></div><div><dt>White</dt><dd>RM 12</dd></div><div><dt>Dirty</dt><dd>RM 15</dd></div></dl>
+      </section>
+      <section class="cat bean">
+        <h4>Seasonal</h4>
+        <p class="origin">Costa Rica La Loma</p>
+        <p class="notes">Strawberry, grape, sweet orange. Heirloom, double anaerobic washed, grown at 1,800–1,900 m.</p>
+        <dl><div><dt>Black</dt><dd>RM 12</dd></div><div><dt>White</dt><dd>RM 14</dd></div><div><dt>Dirty</dt><dd>RM 17</dd></div></dl>
+      </section>
+      <section class="cat bean">
+        <h4>Seasonal</h4>
+        <p class="origin">Ethiopia Yirgacheffe Midsummer Night Moon</p>
+        <p class="notes">Rose, mixed berry jam, peach, citrus. Heirloom, double anaerobic washed, grown at 2,300–2,500 m.</p>
+        <dl><div><dt>Black</dt><dd>RM 14</dd></div><div><dt>White</dt><dd>RM 16</dd></div><div><dt>Dirty</dt><dd>RM 19</dd></div></dl>
+      </section>
+      </div>
+    </section>
+
+    <section class="group" id="drinks">
+      <h3>Drinks</h3>
+      <div class="cats">
+      <section class="cat">
+        <h4>Coffee</h4>
+        <ul class="items">
+          <li><span class="name">Espresso Tonic</span><span class="price">RM 13</span></li>
+          <li><span class="name">Orange Espresso</span><span class="price">RM 15</span></li>
+          <li><span class="name">Mocha</span><span class="price">RM 15</span></li>
+          <li><span class="name">Mont Blanc</span><span class="price">RM 17</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Flavoured coffee</h4>
+        <ul class="items">
+          <li><span class="name">Spanish Latte</span><span class="price">RM 14</span></li>
+          <li><span class="name">Flavoured Latte<small>Vanilla, caramel or hazelnut</small></span><span class="price">RM 14</span></li>
+          <li><span class="name">Caramel Macchiato</span><span class="price">RM 15</span></li>
+          <li><span class="name">Buttercreme Latte</span><span class="price">RM 16</span></li>
+          <li><span class="name">Tiramisu Latte</span><span class="price">RM 17</span></li>
+          <li><span class="name">Creme Brulee Latte</span><span class="price">RM 17</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Matcha</h4>
+        <ul class="items">
+          <li><span class="name">Matcha Latte</span><span class="price">RM 14</span></li>
+          <li><span class="name">Mango Matcha</span><span class="price">RM 16</span></li>
+          <li><span class="name">Berry Matcha</span><span class="price">RM 17</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Chocolate</h4>
+        <ul class="items">
+          <li><span class="name">Signature Chocolate</span><span class="price">RM 13</span></li>
+          <li><span class="name">Berry Chocolate</span><span class="price">RM 15</span></li>
+          <li><span class="name">Orange Chocolate</span><span class="price">RM 16</span></li>
+          <li><span class="name">Creme Brulee Chocolate</span><span class="price">RM 17</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Refreshers</h4>
+        <ul class="items">
+          <li><span class="name">Fresh Lemonade</span><span class="price">RM 10</span></li>
+          <li><span class="name">Fresh Squeezed Orange</span><span class="price">RM 12</span></li>
+          <li><span class="name">Peach Tea</span><span class="price">RM 13</span></li>
+          <li><span class="name">Green Apple Mojito</span><span class="price">RM 13</span></li>
+          <li><span class="name">Strawberry Peach Lemonade</span><span class="price">RM 15</span></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+
+    <section class="group" id="local">
+      <h3>Local food</h3>
+      <div class="cats">
+      <section class="cat">
+        <h4>Nasi lemak series</h4>
+        <ul class="items">
+          <li><span class="name">Nasi Lemak Bungkus</span><span class="price">RM 5</span></li>
+          <li><span class="name">Nasi Lemak Ayam Goreng Berempah</span><span class="price">RM 17</span></li>
+          <li><span class="name">Nasi Lemak Sambal Sotong</span><span class="price">RM 18</span></li>
+          <li><span class="name">Nasi Lemak Rendang Daging</span><span class="price">RM 19</span></li>
+          <li><span class="name">Nasi Lemak Sambal Udang Petai</span><span class="price">RM 20</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Local comfort</h4>
+        <ul class="items">
+          <li><span class="name">Lontong</span><span class="price">RM 12</span></li>
+          <li><span class="name">Nasi Goreng Pedas Arwah</span><span class="price">RM 13</span></li>
+          <li><span class="name">Char Kuey Teow</span><span class="price">RM 14</span></li>
+          <li><span class="name">Laksa Johor</span><span class="price">RM 15</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Local add-ons</h4>
+        <ul class="items">
+          <li><span class="name">Nasi Putih</span><span class="price">RM 2</span></li>
+          <li><span class="name">Nasi Impit</span><span class="price">RM 2</span></li>
+          <li><span class="name">Char Kuey Teow Noodle</span><span class="price">RM 2</span></li>
+          <li><span class="name">Eggs (2 nos)</span><span class="price">RM 3</span></li>
+          <li><span class="name">Nasi Lemak</span><span class="price">RM 3</span></li>
+          <li><span class="name">Sambal Signature</span><span class="price">RM 3</span></li>
+          <li><span class="name">Sambal Kelantan</span><span class="price">RM 3</span></li>
+          <li><span class="name">Sambal Sotong</span><span class="price">RM 9</span></li>
+          <li><span class="name">Ayam Goreng Berempah</span><span class="price">RM 12</span></li>
+          <li><span class="name">Sambal Udang Petai</span><span class="price">RM 13</span></li>
+          <li><span class="name">Rendang Daging</span><span class="price">RM 14</span></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+
+    <section class="group" id="western">
+      <h3>Western food</h3>
+      <div class="cats">
+      <section class="cat">
+        <h4>Ol&#x27; breakie</h4>
+        <ul class="items">
+          <li><span class="name">Eggs on Brioche Toast<small>Scrambled kampung eggs, arugula salad and brioche toast</small></span><span class="price">RM 12</span></li>
+          <li><span class="name">Flai Big Breakfast<small>Scrambled kampung eggs, sauteed mushrooms, pea sprout, sausage, brioche toast and hashbrown</small></span><span class="price">RM 25</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Pancakes</h4>
+        <ul class="items">
+          <li><span class="name">Classic Pancake<small>3 pieces fluffy pancake, butter and golden syrup</small></span><span class="price">RM 16</span></li>
+          <li><span class="name">Breakfast Pancake<small>3 pieces fluffy pancake, beef bacon, sunny side up eggs, butter and golden syrup</small></span><span class="price">RM 20</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Pasta</h4>
+        <ul class="items">
+          <li><span class="name">Spaghetti Aglio Olio<small>With fried boneless chicken</small></span><span class="price">RM 17</span></li>
+          <li><span class="name">Spaghetti Aglio Olio<small>With beef bacon</small></span><span class="price">RM 20</span></li>
+          <li><span class="name">Spaghetti Carbonara<small>With fried boneless chicken</small></span><span class="price">RM 18</span></li>
+          <li><span class="name">Spaghetti Carbonara<small>With beef bacon</small></span><span class="price">RM 21</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Add-ons</h4>
+        <ul class="items">
+          <li><span class="name">Spaghetti Pasta</span><span class="price">RM 4</span></li>
+          <li><span class="name">Brioche Toast (1 slice)</span><span class="price">RM 5</span></li>
+          <li><span class="name">Sauteed Mushrooms</span><span class="price">RM 7</span></li>
+          <li><span class="name">Hashbrown (2 pcs)</span><span class="price">RM 8</span></li>
+          <li><span class="name">Fried Boneless Chicken</span><span class="price">RM 8</span></li>
+          <li><span class="name">Chicken Wings (3 pcs)</span><span class="price">RM 9</span></li>
+          <li><span class="name">Beef Bacon</span><span class="price">RM 10</span></li>
+          <li><span class="name">Breakfast Sausage (1 pc)</span><span class="price">RM 12</span></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+
+    <section class="group" id="desserts">
+      <h3>Desserts</h3>
+      <div class="cats">
+      <section class="cat">
+        <h4>Home-baked desserts</h4>
+        <ul class="items">
+          <li><span class="name">Triple Chocolate Muffin</span><span class="price">RM 12</span></li>
+          <li><span class="name">Apple Crumble Muffin</span><span class="price">RM 12</span></li>
+          <li><span class="name">Raspberry Muffin</span><span class="price">RM 12</span></li>
+          <li><span class="name">Brownies</span><span class="price">RM 15</span></li>
+          <li><span class="name">Banoffee Pie</span><span class="price">RM 17</span></li>
+          <li><span class="name">Tiramisu</span><span class="price">RM 20</span></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h4>Cheesecake series</h4>
+        <ul class="items">
+          <li><span class="name">Burnt Cheesecake</span><span class="price">RM 18</span></li>
+          <li><span class="name">Creme Brulee Burnt Cheesecake</span><span class="price">RM 19</span></li>
+          <li><span class="name">Chocolate Burnt Cheesecake</span><span class="price">RM 20</span></li>
+          <li><span class="name">Earl Grey Burnt Cheesecake</span><span class="price">RM 20</span></li>
+          <li><span class="name">Matcha Burnt Cheesecake</span><span class="price">RM 22</span></li>
+          <li><span class="name">Pistachio Burnt Cheesecake</span><span class="price">RM 22</span></li>
+        </ul>
+      </section>
+      <div class="strip" role="img" aria-label="Six desserts pictured on flai's printed menu"><img src="images/dessert-1.jpg" alt="" width="300" height="200" loading="lazy"><img src="images/dessert-2.jpg" alt="" width="300" height="200" loading="lazy"><img src="images/dessert-3.jpg" alt="" width="300" height="200" loading="lazy"><img src="images/dessert-4.jpg" alt="" width="300" height="200" loading="lazy"><img src="images/dessert-5.jpg" alt="" width="300" height="200" loading="lazy"><img src="images/dessert-6.jpg" alt="" width="300" height="200" loading="lazy"></div>
+      </div>
+    </section>
+
+    <p class="menu-note">Prices are from the menu flai shared on Instagram in December 2026 and may have changed.</p>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+    <div class="photos">
+      <a href="images/pastries.jpg"><img src="images/pastries.jpg" alt="Croissants and pastries on white plates" width="1206" height="1345" loading="lazy"><span>Pastries on the counter</span></a>
+      <a href="images/eggs-on-toast.jpg"><img src="images/eggs-on-toast.jpg" alt="Scrambled eggs and greens on toast" width="1206" height="1345" loading="lazy"><span>Scrambled eggs on toast</span></a>
+      <a href="images/pancakes.jpg"><img src="images/pancakes.jpg" alt="Pancakes with butter and syrup" width="1206" height="1345" loading="lazy"><span>Pancakes, butter and syrup</span></a>
+      <a href="images/breakfast-pancake.jpg"><img src="images/breakfast-pancake.jpg" alt="Pancakes, sunny side up eggs and beef bacon" width="1206" height="1345" loading="lazy"><span>Breakfast Pancake</span></a>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <h2>Visit flai</h2>
+    <div class="visit-grid">
+      <div>
+        <h3>Location</h3>
+        <address>25, Jln Tandok, Bangsar,<br>59100 Kuala Lumpur</address>
+        <a class="button solid" href="https://maps.app.goo.gl/cvtR4CyUsCyH1Chd8" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <!-- HOURS: holiday hours from flai's Instagram post. Update when they announce new ones. -->
+        <p class="big">8am – 6pm</p>
+        <p>Last order 5pm. Holiday season hours from 28 December 2026, until further notice.</p>
+      </div>
+      <div>
+        <h3>Say hello</h3>
+        <div class="buttons">
+          <a class="button solid" href="https://www.instagram.com/lets.flai/" target="_blank" rel="noopener">Instagram @lets.flai</a>
+          <!-- WHATSAPP: when you have the number, replace the <span> line below with this, using your number:
+          <a class="button solid" href="https://wa.me/60XXXXXXXXX" target="_blank" rel="noopener">WhatsApp us</a> -->
+          <span class="button missing">WhatsApp: number needed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Demo website.</strong> A design sample, not flai's official site. Photos and menu belong to flai.</p>
+</footer>
+
+<dialog id="viewer" aria-label="Photo">
+  <button type="button" aria-label="Close photo">Close</button>
+  <img src="images/icon.png" alt="">
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
