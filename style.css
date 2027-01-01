@@ -32,7 +32,6 @@ h2 { font-size: clamp(44px, 9vw, 76px); font-weight: 800; line-height: 1; letter
   font-weight: 600; text-decoration: none;
 }
 .button.solid { background: var(--green); color: var(--white); }
-.button.missing { border-style: dashed; }
 @media (hover: hover) { a.button:hover { background: var(--yolk); border-color: var(--yolk); color: var(--green); } }
 
 /* Opening section */
